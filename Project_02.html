@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<div class="loader"></div>
+<head >
+  <meta charset="UTF-8">
+    <link rel="stylesheet" href="project_01_CSS.css">
+  <div class="title-container">
+    <img src="Boy Studying.gif" alt="Project Icon">
+    <h1>Data Storytelling Project</h1>
+  </div>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #004d99;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #0066cc;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    section h2 {
+      color: #004d99;
+      margin-bottom: 15px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+    .cover-img {
+      width: 50%;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+        .dashboard-img {
+      width: 100%;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+    footer {
+      background: #004d99;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    /* Smooth scroll effect */
+    html {
+      scroll-behavior: smooth;
+    }
+    
+  </style>
+</head>
+<body>
+<!-- Back Arrow Button -->
+<a href="index.html" id="backArrow">
+    &#8592; <!-- Unicode left arrow -->
+</a>
+
+
+  <section id="goals">
+    <div class="card">
+      <h2>Web Scrape Foreclosed Properties Project</h2>
+        <img src="images/Coverpage_Proj02.png" style="display: block; margin-left: auto; margin-right: auto; width: 50%" class="cover-img">
+      <!-- <p>Define the objectives of the project clearly. For example: improving operational efficiency, identifying growth opportunities, or enhancing customer satisfaction through data-driven insights.</p> -->
+    </div>
+  </section>
+
+  <section id="modelling">
+    <div class="card">
+      <h2>Process Flowchart</h2>
+    <img src="images/UB_FlowchartDraw.png" alt="Flow Chart" class="dashboard-img" width="400" height="500">
+      </ul>
+    </div>
+  </section>
+
+  <section id="dashboard">
+    <div class="card">
+      <h2>Dashboard Screenshot</h2>
+      <img src="images/Dashboard_Proj02.png" alt="Dashboard Screenshot" class="dashboard-img">
+    </div>
+  </section>
+
+  <section id="recommendation">
+    <div class="card">
+      <h2>Web Scraping (Selenium + Python)</h2>
+      <video width="840" height="360" controls>
+        <source src="UB Listing Automation.mp4" type="video/mp4">
+        Your browser does not support the video tag
+      
+      </video>
+    </div>
+  </section>
+
+  <footer>
+    <!-- <p>&copy; 2026 Data Storytelling Project</p> -->
+  </footer>
+
+  <script src="script.js">
+    setTimeout(() => {
+        document.getElementById('loader').style.display = 'none';
+        document.getElementById('content').style.display = 'block';
+      }, 3000);
+
+
+    // Example JavaScript: highlight section when clicked in nav
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.forEach(l => l.style.color = 'white');
+        link.style.color = '#ffcc00';
+      });
+    });
+  </script>
+</body>
+</html>

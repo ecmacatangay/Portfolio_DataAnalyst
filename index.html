@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Hero</title>
+    <link rel="stylesheet" href="style.css">
+
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        .example {
+padding-left: 30px;
+}
+    #content {
+        display: none;
+    }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <div class="hero-container">
+
+            <!-- LEFT SIDE -->
+            <div class="hero-text">
+
+                <h1>Dale McManus</h1>
+                <h2>Web Designer</h2>
+
+                <p>
+                    Crafting clean, modern web designs that speak your brand’s story.
+                </p>
+
+                <div class="hero-actions">
+
+                     <!-- <button  class="primary-btn"> <a href="#projects"> View My Work</a></button> -->
+                    <a href="#projects"><button></button>
+                        <button class="primary-btn"> View My Work</button>
+                    </a>
+                    <div class="socials"> 
+                        <a href="mailto:ecmacatangay43@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/erson-macatangay-89822b205/">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        
+                        <!-- <i class="fas fa-envelope"></i> -->
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE -->
+            <div class="hero-image">
+                <img src="images/profile.jpg" alt="profile">
+            </div>
+
+
+        </div>
+
+    </section>
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="example"> My Projects
+            <img src="happy_dog.gif">
+        </h2>
+        <div class="project-card">
+            <div class="banner">
+                <div class="banner-text">
+                    <h1>Dashboard Project #1: Adventure Works Sales</h1>
+                    <p>Join me as we discover Sales and Profit performance of the Adventure Works Sales.</p>
+                    <br>
+                    <p>We will highlights key insights that inform Strategic Decisions and Business Performance.</p>
+                    <div class="cta">
+                        <a class="learn-more" href="Project_01.html">Learn More</a>
+                    </div>
+                </div>
+                <div class="banner-image">
+                    <img src="images/New_Dashboard_Proj01.png" alt="Dashboard Preview">
+                </div>
+    
+            </div>
+            <br>
+            <div class="banner">
+                <div class="banner-text">
+                    <h1>Dashboard Project #2: Foreclosed Properties</h1>
+                    <p>This project aims for Entrepreneur and Home Buyer's looking for Foreclosed Properties on UB Website. </p>
+                    <br>
+                    <p>Let's discover greatest deals base on Location, Pricer per SQM, and Property Type
+                    using Selenium + Python on Web Scraping Automation, Data Cleaning, Transformation, and Power BI for Dashboard.</p>
+                    <div class="cta">
+                        <a class="learn-more" href="Project_02.html">Learn More</a>
+                    </div>
+                </div>
+                <div class="banner-image">
+                    <img src="images/Dashboard_Proj02.png" alt="Dashboard Preview">
+                </div>
+            </div>
+        
+
+    <script src="script.js">
+
+        // Simulate a delay (e.g., 3 seconds)
+            setTimeout(() => {
+                document.getElementById('loader').style.display = 'none';
+                document.getElementById('content').style.display = 'block';
+            }, 3000);
+    </script>
+
+</body>
+
+</html>

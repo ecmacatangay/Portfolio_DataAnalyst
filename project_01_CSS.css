@@ -1,0 +1,59 @@
+#backArrow {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #007acc;
+    color: #fff;
+    font-size: 24px;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s;
+}
+
+#backArrow:hover {
+    background: #005f99;
+    /* background: rgb(163, 27, 27); */
+}
+    .title-container {
+      display: flex;              /* put text and image side by side */
+      align-items: center;        /* vertically center them */
+      gap: 12px;                  /* space between text and image */
+    }
+    .title-container h1 {
+      font-size: 32px;
+      margin: 0;
+    }
+    .title-container img {
+      width: 40px;                /* adjust size of icon/logo */
+      height: auto;
+    }
+  .title-container {
+      display: flex;
+      /* put image and text side by side */
+      align-items: center;
+      /* vertically center them */
+      gap: 12px;
+        background: #004d99;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    justify-content: center;
+      /* spacing between image and text */
+  }
+
+  .title-container h1 {
+      font-size: 32px;
+      margin: 0;
+      color: white;
+      text-align: center;
+      
+      /* adjust to match your design */
+  }
+
+  .title-container img {
+      width: 100px;
+      /* adjust size of icon/logo */
+      /* height: auto; */
+  }
